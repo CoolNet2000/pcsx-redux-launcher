@@ -62,3 +62,4 @@ Build one solid default profile before adding a single game. Set your preferred 
 PCSX Redux and PlayStation are trademarks of their respective owners. Pcsx Redux Launcher is an independent front-end and is not affiliated with or endorsed by Sony Interactive Entertainment or the PCSX Redux developers.
 
 <!-- m:451936dbf9 -->
+
